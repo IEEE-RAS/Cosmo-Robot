@@ -2,3 +2,4 @@
 .vscode
 models/
 .venv
+/build-rp2040
